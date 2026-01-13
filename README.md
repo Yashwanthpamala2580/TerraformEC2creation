@@ -18,6 +18,4 @@ Created for learning and interview demonstration purposes.
 - main.tf : EC2 resource definition
 - outputs.tf : Outputs
 
-## Note
-This repository is created for demonstration only.
-Terraform code is not executed.
+
